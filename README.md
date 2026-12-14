@@ -106,6 +106,11 @@ To update the theme run `bundle update`.
 
 Remote themes are similar to Gem-based themes, but do not require `Gemfile` changes or whitelisting making them ideal for sites hosted with GitHub Pages.
 
+# MM Setup
+ruby -v should be >=3.3.14
+Gemfile needs github-pages >=232
+Run: 'bundle exec jekyll serve' to preview site locally
+
 To install:
 
 1. Create/replace the contents of your `Gemfile` with the following:
