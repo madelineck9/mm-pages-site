@@ -16,19 +16,19 @@ minimal_mistakes_skin    : "sunrise" # "air", "aqua", "contrast", "dark", "dirt"
 
 # Site Settings
 locale                   : "en-US"
-direction                : # "ltr" (default), "rtl" # set the direction of the page
+direction                : "ltr" # "ltr" (default), "rtl" # set the direction of the page
 title                    : # "mm"
 title_separator          : # "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "M McCormack"
 # description              : "An amazing website."
-url                      : "https://madelineck9.github.io/" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : "https://madelineck9.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "/website" # the subpath of your site, e.g. "/blog"
 repository               : madelineck9/website # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : "/assets/images/mm/mm-purple-play.gif" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+logo                     : "/assets/images/mm/mm-logo1.jpg" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
-breadcrumbs              : # true, false (default)
+breadcrumbs              : true # true, false (default)
 words_per_minute         : 200
 enable_copy_code_button  : # true, false (default)
 copyright                : # "copyright" name, defaults to site.title
@@ -115,21 +115,21 @@ analytics:
 # Site Author
 author:
   name             : "M McCormack"
-  # avatar           : "/assets/images/mm/mm-profile-pic.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "Hi! My name is M and I'm currently a first-year PhD Student at Northwestern University's Technology and Social Behavior Program. My research pursuits lie in particular applications of affect theory and music cognition to audio machine learning architectures in terms of expanding affective resolution. These questions span from intention within computational methodologies themselves, to tangible and felt human-computer interaction configurations. I most recently worked in industry as a sound designer for video games, and I continue to find fascination with the more plasmatic end of such systems of dynamic audio as well. In my free time, I love to play Afro-Cuban jazz drums, record long-form drum machine tracks, and play recreational sports!"
+  avatar           : "/assets/images/mm/mm-profile-pic.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
+  bio              : "Hi! My name is M and I'm currently a first-year PhD Student at Northwestern University's Technology and Social Behavior Program. There, I work within the Interactive Audio Lab (led by Dr. Bryan Pardo) and the NOISE Lab (led by Dr. Daniel Shanahan). My research pursuits lie in particular applications of affect theory and music cognition to audio machine learning architectural advancements in terms of expanding affective resolution. These questions span from intention within computational methodologies themselves, to tangible and felt human-computer interaction configurations. I most recently worked in industry as a sound designer for video games, and I continue to find fascination with the more plasmatic end of such systems of dynamic audio as well. In my free time, I love to play Afro-Cuban jazz drums, record long-form drum machine tracks, and play recreational sports!"
   location         : "Chicago, IL"
   email            : "mmccormack@u.northwestern.edu"
   # fediverse      : "@you@instance.social"  # used for fediverse:creator meta tag
   links:
-    - label: "Email"
-      icon: "fas fa-fw fa-square-envelope"
-      url: "mailto:mmccormack@u.northwestern.edu"
+    # - label: "Email"
+    #   icon: "fas fa-fw fa-square-envelope"
+    #   url: "mailto:mmccormack@u.northwestern.edu"
     # - label: "Website"
     #   icon: "fas fa-fw fa-link"
       # url: "https://your-website.com"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-square-linkedin"
-      url: "www.linkedin.com/in/madeline-mccormack-77412b253"
+      url: "https://www.linkedin.com/in/madeline-mccormack-77412b253"
     # - label: "Facebook"
     #   icon: "fab fa-fw fa-square-facebook"
       # url: "https://facebook.com/"

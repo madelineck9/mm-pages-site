@@ -1,9 +1,20 @@
 ---
-layout: archive
+layout: default
 ---
 {%- assign locale = page.locale | default: layout.locale | default: site.locale %}
 
-{{ content }}
+<div id="main" role="main" class="home">
+  {% include home-author.html locale=locale %}
+
+  {{ content }}
+
+  <a class="home__feature" href="{{ '/recentwork/' | relative_url }}">
+    <img src="{{ '/assets/images/mm/mm-purple-play.gif' | relative_url }}" alt="Recent Work">
+  </a>
+</div>
+
+{% comment %}
+  Recent posts list, turned off. Move this block back inside #main above to show it again.
 
 <h3 class="archive__subtitle">{{ site.data.ui-text[locale].recent_posts | default: "Recent Posts" }}</h3>
 
@@ -19,3 +30,4 @@ layout: archive
 </div>
 
 {% include paginator.html locale=locale %}
+{% endcomment %}

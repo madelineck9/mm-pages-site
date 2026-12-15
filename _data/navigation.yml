@@ -2,10 +2,12 @@
 main:
   # - title: "Quick-Start Guide"
     # url: https://mmistakes.github.io/minimal-mistakes/docs/quick-start-guide/
+  # - title: "MM"
+  #   url:
   - title: "CV"
-    url: https://madelineck9.github.io/CV/
+    url: /CV/
   - title: "Recent Work"
-    url: https://madelineck9.github.io/recentwork/
+    url: /recentwork/
   # - title: "Sample Collections"
   #   url: /collection-archive/
   # - title: "Sitemap"
