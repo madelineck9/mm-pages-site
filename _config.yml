@@ -17,16 +17,16 @@ minimal_mistakes_skin    : "sunrise" # "air", "aqua", "contrast", "dark", "dirt"
 # Site Settings
 locale                   : "en-US"
 direction                : # "ltr" (default), "rtl" # set the direction of the page
-title                    : "mm"
-title_separator          : "-"
+title                    : # "mm"
+title_separator          : # "-"
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "M McCormack"
 # description              : "An amazing website."
-url                      : "www.mmccormack.com" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : # the subpath of your site, e.g. "/blog"
-repository               : madelineck9/mm-pages-site # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+url                      : "https://madelineck9.github.io/" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : "/website" # the subpath of your site, e.g. "/blog"
+repository               : madelineck9/website # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : "/assets/images/mm/mm-purple-play.gif" # path of fallback teaser image, e.g. "/assets/images/500x300.png"
-logo                     : "/assets/images/mm/mm-logo1.jpg" # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
+logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
 breadcrumbs              : # true, false (default)
 words_per_minute         : 200
@@ -115,7 +115,7 @@ analytics:
 # Site Author
 author:
   name             : "M McCormack"
-  avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
+  # avatar           : "/assets/images/mm/mm-profile-pic.jpg" # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "Hi! My name is M and I'm currently a first-year PhD Student at Northwestern University's Technology and Social Behavior Program. My research pursuits lie in particular applications of affect theory and music cognition to audio machine learning architectures in terms of expanding affective resolution. These questions span from intention within computational methodologies themselves, to tangible and felt human-computer interaction configurations. I most recently worked in industry as a sound designer for video games, and I continue to find fascination with the more plasmatic end of such systems of dynamic audio as well. In my free time, I love to play Afro-Cuban jazz drums, record long-form drum machine tracks, and play recreational sports!"
   location         : "Chicago, IL"
   email            : "mmccormack@u.northwestern.edu"
@@ -317,6 +317,17 @@ compress_html:
   ignore:
     envs: development
 
+# Collections
+# collections:
+#   recipes:
+#     output: true
+#     permalink: /:collection/:path/
+#   pets:
+#     output: true
+#     permalink: /:collection/:path/
+#   portfolio:
+#     output: true
+#     permalink: /:collection/:path/
 
 # Defaults
 defaults:

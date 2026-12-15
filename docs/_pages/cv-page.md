@@ -1,6 +1,6 @@
 ---
 title: "CV"
-permalink: /cv/
+permalink: /CV/
 # date: 2026-12-15T03:02:20+00:00
 ---
 
