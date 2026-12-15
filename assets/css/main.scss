@@ -1,9 +1,11 @@
 ---
-# Only the main Sass file needs front matter (the dashes are enough)
+// Only the main Sass file needs front matter (the dashes are enough)
 search: false
 ---
 
 @charset "utf-8";
+
+$doc-font-size: 15px; // theme default is 16px; the larger screen sizes scale from this
 
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
@@ -23,7 +25,7 @@ search: false
   object-fit: cover;
   float: right;            // sit on the right; name and bio flow to its left
   margin: 0 0 1em 1.5em;   // space between the photo and the text
-  // display: block; --> if I want avatar .jpg on its own line above
+  // display: block;    // --> if I want avatar .jpg on its own line above
   // margin-left: auto;
 }
 
@@ -67,4 +69,8 @@ search: false
   display: block;
   margin: 0 auto;
   max-width: 100%;
+}
+
+.site-logo img {
+  max-height: 2.85rem; // theme default is 2rem; raising for a bigger logo
 }

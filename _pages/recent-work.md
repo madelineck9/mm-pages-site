@@ -8,7 +8,7 @@ permalink: /recentwork/
 
 #### Ongoing Research
 
-I study how audio machine-learning models can represent and control the affective qualities of sound, drawing on sound studies, affect theory, and a decade of work as a sound designer, audio programmer, and composer. My research interests are generative audio models, affective granularity in model representations, and human-in-the-loop creative tools.
+I study how audio machine-learning models can represent and control the affective qualities of sound, drawing on sound studies, affect theory, and a decade of work as a sound designer, audio programmer, and composer. My research interests are generative audio models, affective granularity in model representations, and human-in-the-loop creative tools. I currently conduct research in Northwestern's [Interactive Audio Lab](https://interactiveaudiolab.github.io/) under Dr. Bryan Pardo, and in the [NOISE Lab](https://sites.northwestern.edu/noise/research/publications/) under Dr. Daniel Shanahan.
 
 **_Research Assistant (secondary author) Perceived Listener Experience of Algorithmically Mediated Music Listening, NOISE Lab / Daniel Shanahan, Northwestern University — Nov 2026– present_**
 
